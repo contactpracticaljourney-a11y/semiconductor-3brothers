@@ -1,0 +1,6 @@
+{
+  "name": "Semiconductor Physics — P–N & Heterojunction Presentation",
+  "description": "Interactive Semiconductor Physics presentation covering P–N Junction and Heterojunction Semiconductors with a live Three.js 3D carrier & crystal lattice physics simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
